@@ -12,3 +12,7 @@ Welcome to the firmidable-git-scripts wiki!
 
 ## Config files
 * [.database.sh](https://github.com/ferkungamaboobo/firmidable-git-scripts/wiki/.database.sh)
+
+## Workflows
+* [Initial Website Setup Workflow](https://github.com/ferkungamaboobo/firmidable-git-scripts/wiki/Initial-Website-Setup-Workflow)
+* [Task Workflow](https://github.com/ferkungamaboobo/firmidable-git-scripts/wiki/Task-Workflow)
