@@ -13,7 +13,7 @@ This is typically run as part of [git_dev](https://github.com/ferkungamaboobo/fi
 ***
 ## Prerequisites
 
-* A database that follows the naming format [ACCOUNT]_z_[LIVE_DB] created. We did not include creation of the database in the scripts due to permissions issues with cPanel.
+* A database that follows the naming format ACCOUNT_z_LIVE_DB created. We did not include creation of the database in the scripts due to permissions issues with cPanel.
 * A [.database.sh](https://github.com/ferkungamaboobo/firmidable-git-scripts/wiki/.database.sh) file in the index directory that has the right database login information.
 * The dev directory to be a git worktree and branch.
 
