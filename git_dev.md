@@ -16,7 +16,7 @@ This should be run once, after [git_start](https://github.com/ferkungamaboobo/fi
 * A git repository in the index directory.
 * A database that follows the naming format [ACCOUNT]_z_[LIVE_DB] created. We did not include this in the scripts due to permissions issues with cPanel.
 * A [.database.sh](https://github.com/ferkungamaboobo/firmidable-git-scripts/wiki/.database.sh) file in the index directory that has the right database login information.
-* A subdomain created for the dev site at dev.example.com, which uses 
+* A subdomain created for the dev site at dev.example.com, which uses /dev/ as its home directory
 
 ## List of commands run by script
 
