@@ -20,11 +20,11 @@ This is run after completing work within a task branch.
 
 If the site is a WordPress site:
 
-# `mysqldump -u "$DBUSER" -p"$DBPASS" "$DBNAME" "$DBPRFX"postmeta "$DBPRFX"posts "$DBPRFX"terms "$DBPRFX"termmeta "$DBPRFX"term_relationships "$DBPRFX"term_taxonomy "$DBPRFX"options > db.sql` Pulls "important" tables for WordPress and saves them as a file in the current directory.
+1. `mysqldump -u "$DBUSER" -p"$DBPASS" "$DBNAME" "$DBPRFX"postmeta "$DBPRFX"posts "$DBPRFX"terms "$DBPRFX"termmeta "$DBPRFX"term_relationships "$DBPRFX"term_taxonomy "$DBPRFX"options > db.sql` Pulls "important" tables for WordPress and saves them as a file in the current directory.
 
 If the site is an ExpressionEngine 2 site:
 
-# `mysqldump -u "$DBUSER" -p"$DBPASS" "$DBNAME" exp_channels exp_channel_data exp_channel_fields exp_channel_titles exp_seolite_content exp_sites exp_snippets exp_structure exp_templates exp_template_groups > db.sql` Pulls "important" tables for ExpressionEngine 2 and saves them as a file in the current directory.
+1. `mysqldump -u "$DBUSER" -p"$DBPASS" "$DBNAME" exp_channels exp_channel_data exp_channel_fields exp_channel_titles exp_seolite_content exp_sites exp_snippets exp_structure exp_templates exp_template_groups > db.sql` Pulls "important" tables for ExpressionEngine 2 and saves them as a file in the current directory.
 
 ## Next steps
 
