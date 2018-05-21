@@ -8,7 +8,7 @@ This is run after completing work within a task branch.
 
 ## Function call
 
-`db_dev`
+`db_pull`
 
 ***
 ## Prerequisites
