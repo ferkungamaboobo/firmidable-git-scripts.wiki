@@ -21,7 +21,7 @@ If the git status looks correct and isn't including any files that shouldn't be 
 
 1. `git add --all` Adds all the files listed in the status to the branch
 1. `git commit -m "Initial commit"` This commits the files to the branch, with the message "Initial commit"
-
+1. Most likely, you will want to run [git_dev](https://github.com/ferkungamaboobo/firmidable-git-scripts/wiki/git_dev)
 
 ***
 
