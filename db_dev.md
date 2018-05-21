@@ -30,8 +30,8 @@ If there is no database in the naming format above, the script outputs an error.
 1. `echo -e "DBUSER=\x22$DBUSER\x22\nDBPASS=\x22$DBPASS\x22\nDBNAME=\x22$DDNAME\x22\nDBPRFX=\x22$DBPRFX\x22\nSITEHM=\x22$SITEDM\x22" > dev/.database.sh` Echoes the contents of the dev .database.sh into the file.
 1. `chmod 0660 dev/.database.sh` Changes the permissions of the dev .database.sh to not be accessible publicly.
 1. `cd dev` Moves into the dev to change to the dev branch
-1. `git update-index --add .database.sh` Adds the .database.sh to the git index so it can be taken out of the worktree.'
-1. `git update-index --skip-worktree .database.sh` 
+1. `git update-index --add .database.sh` Adds the .database.sh to the git index so it can be taken out of the worktree.
+1. `git update-index --skip-worktree .database.sh` Takes the .database.sh out of the worktree to make sure it's not copied into 
 
 If there's a wp-config.php file, which is a test to see if the site is a WordPress site run the next two commands:
 1. `mysql -u "$DBUSER" -p"$DBPASS" "$DDNAME" -e "UPDATE "$DBPRFX"options SET option_name='siteurl', option_value='$SITEDM' WHERE option_id = 1;"` Updates the siteurl listing in the _options table to dev.example.com
