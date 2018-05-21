@@ -1,8 +1,8 @@
 ## When to use script
 
-Use `git_dev` to copy the live database into a dev site database.
+Use `git_dev` to create a dev site and a git branch for the dev site.
 
-This is typically run as part of [git_dev](https://github.com/ferkungamaboobo/firmidable-git-scripts/wiki/git_dev) but can be run on its own if it didn't run correctly as part of that script.
+This should be run once, after [git_start](https://github.com/ferkungamaboobo/firmidable-git-scripts/wiki/git_start)
 
 ***
 
